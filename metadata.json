@@ -1,0 +1,6 @@
+{
+  "name": "แผนที่ชีววิถี 3 มิติ — วิทยาลัยเทคโนโลยีพะเยา",
+  "description": "เว็บแอปพลิเคชันแผนที่ชีววิถี 3 มิติแบบโต้ตอบได้ ศูนย์การเรียนรู้เศรษฐกิจพอเพียง วิทยาลัยเทคโนโลยีพะเยา สไตล์ Low-Poly",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
